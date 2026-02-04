@@ -1,0 +1,7 @@
+local a=string.char;local b=table.concat;local c=math.random;local d=pcall;local e=loadstring;local f=_G;local g=game;local h=string.sub;local i="";for j=1,32 do i=i..a(c(33,126)) end;local k=i;local l="";local m={};local n="HEDWBS123";local o={[123456789]=true};if not f.Key or f.Key~=n then g.Players.LocalPlayer:Kick("Sai key! Truy cập bị từ chối.");return end;if not o[g.Players.LocalPlayer.UserId] then g.Players.LocalPlayer:Kick("Bạn không có quyền dùng script này.");return end;local p=[[
+if not game:IsLoaded() then
+    repeat task.wait() until game:IsLoaded()
+end
+
+-- [CODE GỐC CỦA BẠN GIỮ NGUYÊN TẠI ĐÂY]
+]];local q,r=d(function()e(p)()end);if not q then warn(r) end
